@@ -10,6 +10,18 @@ Bootstrap Claude Code, configure PATH, and create a default `~/.claude/CLAUDE.md
 curl -fsSL https://raw.githubusercontent.com/wazzzy/cc/main/setup.sh | bash
 ```
 
+## Statusline
+
+A highly customizable status line formatter for Claude Code CLI:
+
+```
+# Run the configuration TUI with npm
+npx -y ccstatusline@latest
+
+# Or with Bun (faster)
+bunx -y ccstatusline@latest
+```
+
 ## Usage
 
 ### skills
