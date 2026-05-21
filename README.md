@@ -129,3 +129,9 @@ uvx --from git+https://github.com/wazzzy/cc templates django --force
 | Template | Default path | Description |
 |---|---|---|
 | `django` | `./backend/` | CLAUDE.md for Python/Django projects |
+
+## Run claude without flicker
+
+```
+CLAUDE_CODE_NO_FLICKER=1 claude
+```
