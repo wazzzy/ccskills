@@ -122,7 +122,7 @@ uvx --from git+https://github.com/wazzzy/cc templates django --force
 | `write-prd` | user | Create a PRD through user interview and codebase exploration |
 | `plan-from-prd` | user | Turn a PRD into a multi-phase implementation plan |
 | `issues-from-prd` | user | Break a PRD into independently-grabbable issues |
-| `mr-review` | user | Review a GitLab merge request via `glab` |
+| `mr-review` | user | Review a GitLab merge request via `glab` (see [INSTALL-GLAB.md](src/skills/mr-review/INSTALL-GLAB.md) for `glab` setup) |
 | `tdd-backend` | project | TDD for Python/Django with red-green-refactor |
 | `tdd-frontend` | project | TDD for TypeScript/React/Next.js with RTL + Vitest |
 
