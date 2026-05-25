@@ -56,6 +56,7 @@ Should report `Logged in` for `gitlabproxy.lightinfosys.com`.
 
 ## Notes
 
+- You might have to change the permission of config.yml `chmod 600 ~/.config/glab-cli/config.yml`
 - `glab mr list` (and similar commands) infer the host from the current git repo's remote, so inside a repo cloned from `gitlabproxy.lightinfosys.com` they work without any flag.
 - For ad-hoc commands outside a repo, glab falls back to the top-level `host:` setting above.
 - To add gitlab.com later, append another entry under `hosts:` — multiple hosts coexist fine.
