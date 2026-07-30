@@ -1,0 +1,98 @@
+{
+  "version": 3,
+  "lines": [
+    [
+      {
+        "id": "42fa7985-5802-43b9-a159-7cfc62081354",
+        "type": "model",
+        "color": "blue",
+        "rawValue": true,
+        "merge": true
+      },
+      {
+        "id": "3e8fe8d8-7ffc-4b44-ad0c-87df3f4b6726",
+        "type": "context-length",
+        "color": "white",
+        "merge": true,
+        "rawValue": true
+      },
+      {
+        "id": "7e0cde4b-c5cb-4869-8d35-3b6fa91904f2",
+        "type": "thinking-effort",
+        "color": "brightMagenta",
+        "rawValue": true
+      },
+      {
+        "id": "4a0701b4-b9eb-4fb5-9370-7320a5cb6d30",
+        "type": "session-usage",
+        "color": "brightYellow",
+        "merge": true,
+        "rawValue": true
+      },
+      {
+        "id": "4de28f1c-37be-4050-ac48-b796e3c0a3ef",
+        "type": "reset-timer",
+        "color": "yellow",
+        "metadata": {
+          "absolute": "false"
+        },
+        "rawValue": true
+      },
+      {
+        "id": "f5c8b174-f48f-4bc7-9ff9-15e80b01540a",
+        "type": "git-branch",
+        "color": "cyan"
+      },
+      {
+        "id": "62a612e8-5a97-41d3-b7f4-1ce8c140bd7f",
+        "type": "git-changes",
+        "color": "red"
+      },
+      {
+        "id": "6f89bbfa-7824-4f73-a2be-1e11aa53a28c",
+        "type": "weekly-usage",
+        "rawValue": true
+      },
+      {
+        "id": "eb42473a-454c-4d21-b179-1af80f5c1980",
+        "type": "weekly-reset-timer",
+        "color": "brightCyan",
+        "rawValue": true
+      },
+      {
+        "id": "fe5bf984-9468-41f2-ae64-4a20afeca9d2",
+        "type": "claude-account-email",
+        "rawValue": true
+      }
+    ],
+    [],
+    []
+  ],
+  "flexMode": "full-minus-40",
+  "compactThreshold": 60,
+  "colorLevel": 3,
+  "defaultPadding": " ",
+  "defaultPaddingSide": "left",
+  "inheritSeparatorColors": false,
+  "globalBold": true,
+  "gitCacheTtlSeconds": 5,
+  "minimalistMode": false,
+  "powerline": {
+    "enabled": false,
+    "separators": [
+      ""
+    ],
+    "separatorInvertBackground": [
+      false
+    ],
+    "startCaps": [],
+    "endCaps": [],
+    "theme": "catppuccin",
+    "autoAlign": true,
+    "continueThemeAcrossLines": true
+  },
+  "installation": {
+    "method": "auto-update",
+    "packageManager": "npm"
+  }
+}
