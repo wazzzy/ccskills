@@ -12,14 +12,34 @@ curl -fsSL https://raw.githubusercontent.com/wazzzy/cc/main/setup.sh | bash
 
 ## Statusline
 
-A highly customizable status line formatter for Claude Code CLI:
+A highly customizable status line formatter for Claude Code CLI. `setup.sh` installs and
+configures it, so the curl one-liner above carries your statusline to any machine:
 
+1. `npm install -g ccstatusline`
+2. downloads `src/statusline/settings.json` → `~/.config/ccstatusline/settings.json`
+3. merges the `statusLine` key into `~/.claude/settings.json` (other keys preserved)
+
+These three steps are non-fatal — a box without `npm` or `python3` still completes the rest
+of the setup, with a warning.
+
+### Changing the preferences
+
+`src/statusline/settings.json` is the single source of truth. Edit it directly, or regenerate
+it from a machine you have configured the way you like:
+
+```sh
+# tweak interactively, then copy the result back into the repo
+ccstatusline
+cp ~/.config/ccstatusline/settings.json src/statusline/settings.json
 ```
-# Run the configuration TUI with npm
-npx -y ccstatusline@latest
 
-# Or with Bun (faster)
-bunx -y ccstatusline@latest
+Commit and push — `setup.sh` fetches from `main`, so the next machine picks it up.
+
+To run the configuration TUI without installing it globally:
+
+```sh
+npx -y ccstatusline@latest
+bunx -y ccstatusline@latest   # or with Bun (faster)
 ```
 
 ## Usage
